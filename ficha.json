@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updatedAt": 1797085591395,
+ "updatedAt": 1797085638861,
  "info": {
   "name": "Sebastião \"Ugrak\" Bariga",
   "player": "HQuaiato",
@@ -85,7 +85,7 @@
    "id": "gm",
    "name": "Poder do Gigante",
    "desc": "ação bônus · 1 minuto",
-   "max": 2,
+   "max": 3,
    "reset": "long"
   },
   {
